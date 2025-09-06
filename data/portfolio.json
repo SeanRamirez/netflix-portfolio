@@ -1,0 +1,110 @@
+{
+  "hero": {
+    "name": "Asim",
+    "title": "Full Stack Developer",
+    "subtitle": "Crafting digital experiences with code",
+    "videoUrl": "/placeholder.svg?height=1080&width=1920"
+  },
+  "featuredProjects": [
+    {
+      "id": "1",
+      "title": "E-Commerce Platform",
+      "description": "A modern e-commerce solution built with Next.js and Stripe",
+      "thumbnail": "/placeholder.svg?height=300&width=500",
+      "videoUrl": "/placeholder.svg?height=720&width=1280",
+      "technologies": ["Next.js", "TypeScript", "Stripe", "Tailwind CSS"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/asim/ecommerce",
+      "featured": true
+    },
+    {
+      "id": "2",
+      "title": "AI Chat Application",
+      "description": "Real-time chat app with AI integration and modern UI",
+      "thumbnail": "/placeholder.svg?height=300&width=500",
+      "videoUrl": "/placeholder.svg?height=720&width=1280",
+      "technologies": ["React", "Node.js", "OpenAI", "Socket.io"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/asim/ai-chat",
+      "featured": true
+    }
+  ],
+  "allProjects": [
+    {
+      "id": "3",
+      "title": "Task Management App",
+      "description": "Collaborative task management with real-time updates",
+      "thumbnail": "/placeholder.svg?height=300&width=500",
+      "videoUrl": "/placeholder.svg?height=720&width=1280",
+      "technologies": ["Vue.js", "Firebase", "Vuetify"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/asim/task-manager",
+      "featured": false
+    },
+    {
+      "id": "4",
+      "title": "Weather Dashboard",
+      "description": "Beautiful weather app with location-based forecasts",
+      "thumbnail": "/placeholder.svg?height=300&width=500",
+      "videoUrl": "/placeholder.svg?height=720&width=1280",
+      "technologies": ["React Native", "Weather API", "Expo"],
+      "liveUrl": "https://example.com",
+      "githubUrl": "https://github.com/asim/weather-app",
+      "featured": false
+    }
+  ],
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Building Scalable React Applications",
+      "excerpt": "Best practices for structuring large React applications",
+      "thumbnail": "/placeholder.svg?height=300&width=500",
+      "publishDate": "2024-01-15",
+      "readTime": "8 min read",
+      "url": "/blog/scalable-react-apps"
+    },
+    {
+      "id": "2",
+      "title": "The Future of Web Development",
+      "excerpt": "Exploring emerging trends and technologies in web development",
+      "thumbnail": "/placeholder.svg?height=300&width=500",
+      "publishDate": "2024-01-10",
+      "readTime": "6 min read",
+      "url": "/blog/future-web-development"
+    }
+  ],
+  "connect": [
+    {
+      "id": "1",
+      "platform": "GitHub",
+      "username": "@asim",
+      "url": "https://github.com/asim",
+      "thumbnail": "/placeholder.svg?height=200&width=200",
+      "description": "Check out my open source projects"
+    },
+    {
+      "id": "2",
+      "platform": "LinkedIn",
+      "username": "Asim Developer",
+      "url": "https://linkedin.com/in/asim",
+      "thumbnail": "/placeholder.svg?height=200&width=200",
+      "description": "Let's connect professionally"
+    },
+    {
+      "id": "3",
+      "platform": "Twitter",
+      "username": "@asim_dev",
+      "url": "https://twitter.com/asim_dev",
+      "thumbnail": "/placeholder.svg?height=200&width=200",
+      "description": "Follow for tech updates"
+    },
+    {
+      "id": "4",
+      "platform": "Email",
+      "username": "asim@example.com",
+      "url": "mailto:asim@example.com",
+      "thumbnail": "/placeholder.svg?height=200&width=200",
+      "description": "Get in touch directly"
+    }
+  ]
+}
